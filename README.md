@@ -1,38 +1,24 @@
-# Dragos CTF 2026 Writeups 🛡️
+# [YOUR_PROJECT_NAME]
 
-Welcome to our team's writeup repository for the **Dragos Capture the Flag 2026**! This repository contains our detailed methodologies, tools, and step-by-step solutions for the challenges we tackled during the event, focusing on Operational Technology (OT) and Industrial Control Systems (ICS) cybersecurity.
+[Add a brief description of your project here.]
 
-## 🏆 Team Performance: ImproperPhracktion
+## Overview
 
-We are proud to share our results from the competition. 
+[Describe the purpose of this repository and what readers or contributors will find here.]
 
-<!-- Replace 'assets/scoreboard.png' with the actual path to your image in this repo -->
-![Dragos CTF 2026 Team ImproperPhracktion Results](assets/scoreboard.png)
+## Repository Structure
 
-*   **Team Name:** ImproperPhracktion
-*   **Final Placement:** 98th Place
-*   **Total Score:** 28,600 points
-
-### 👥 The Team
-A massive shoutout to the members who contributed to our solves during the event:
-*   **sev-** *(Captain, myself)* — 6,400 points
-*   **Amalin izni** — 22,200 points
-*   **Pami** — 0 points
-
----
-
-## 📂 Repository Structure
-
-This repository is organized by challenge category. Inside each category, you will find a folder for the specific challenge topic, which contains the challenge files, our notes, and the final writeup.
+Organize project material into clearly named categories or components. For example:
 
 ```text
-DragosCTF2026Writeup/
-│
-├── Category (e.g., Project Blackout)
-│   └── Challenge Topic (e.g., After Action)
-│       ├── README.md (The Writeup)
-│       └── [Challenge Files]
-│
-└── Category (e.g., Impair Process Control)
-    └── Challenge Topic (e.g., Deep Cover)
-        └── ...
+[YOUR_PROJECT_NAME]/
+├── [CATEGORY]/
+│   └── [TOPIC]/
+│       ├── README.md
+│       └── [supporting files]
+└── README.md
+```
+
+## Getting Started
+
+[Add setup, usage, and contribution instructions that apply to this project.]
