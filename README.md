@@ -1,4 +1,4 @@
-# [YOUR_PROJECT_NAME]
+# Dragos CTF2026
 
 [Add a brief description of your project here.]
 
